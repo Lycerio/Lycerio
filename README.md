@@ -14,9 +14,7 @@
   <img src="https://komarev.com/ghpvc/?username=Lycerio&style=flat-square&label=visites&color=30363d&labelColor=0d1117" />
 </div>
 
----
-
-## 🧰 Stacks
+## Stacks
 
 <div align="center">
 
@@ -64,7 +62,7 @@
 
 ---
 
-## 🔗 Liens
+## Liens
 
 <div align="center">
   <a href="https://twitch.tv/Lycerio_">

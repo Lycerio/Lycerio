@@ -18,7 +18,7 @@
 
 ---
 
-## 🧰 Stacks
+## Stacks
 
 <div align="center">
 
@@ -49,41 +49,7 @@
 
 ---
 
-## 🖥️ Activité
-
-<div align="center" style="max-width:720px;margin:0 auto;">
-  <div style="
-    background:#1e1e1e;
-    border:1px solid #333;
-    border-radius:8px;
-    overflow:hidden;
-    box-shadow:0 8px 24px rgba(0,0,0,0.4);
-    font-family:'Courier New',Courier,monospace;
-  ">
-    <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:#2d2d2d;border-bottom:1px solid #333;">
-      <div style="display:flex;gap:6px;">
-        <span style="width:12px;height:12px;border-radius:50%;background:#ff5f56;display:inline-block;"></span>
-        <span style="width:12px;height:12px;border-radius:50%;background:#ffbd2e;display:inline-block;"></span>
-        <span style="width:12px;height:12px;border-radius:50%;background:#27c93f;display:inline-block;"></span>
-      </div>
-      <div style="color:#e0e0e0;font-size:13px;letter-spacing:1px;">activity</div>
-    </div>
-    <div style="padding:16px;color:#d4d4d4;">
-      <div style="color:#569cd6;font-weight:bold;margin-bottom:12px;font-size:14px;">lycerio@github:~$ </div>
-      <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;">
-        <img src="./metrics.isocalendar.svg" alt="Calendrier de contributions" style="width:100%;max-width:680px;border:1px solid #333;border-radius:4px;background:#252526;" />
-        <img src="./metrics.languages.svg" alt="Langages les plus utilisés" style="width:48%;border:1px solid #333;border-radius:4px;background:#252526;" />
-        <img src="./metrics.terminal.svg" alt="Habitudes de code" style="width:48%;border:1px solid #333;border-radius:4px;background:#252526;" />
-      </div>
-    </div>
-  </div>
-</div>
-
-<br>
-
----
-
-## 🔗 Liens
+## Liens
 
 <div align="center">
   [twitch](https://twitch.tv/Lycerio_) &nbsp;/&nbsp; [linkedin](#) &nbsp;/&nbsp; [discord](Lycerio) &nbsp;/&nbsp; [mail](#)

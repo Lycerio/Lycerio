@@ -119,3 +119,11 @@
     </div>
   </div>
 </div>
+
+---
+
+## 🎮 Pacman
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Lycerio/Lycerio/pacman-output/pacman-contribution-graph-dark.svg?game=pacman" alt="Pacman contribution graph" style="border:1px solid #333;border-radius:4px;background:#1e1e1e;" />
+</div>
